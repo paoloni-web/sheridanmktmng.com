@@ -1,0 +1,64 @@
+:root{--ink:#0f172a;--mute:#64748b;--line:#e2e8f0;--brand:#1f3a5f;--brand2:#2b5288;--bg2:#f8fafc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.6;color:var(--ink);background:#fff}
+a{color:var(--brand2)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:.2px;font-size:17px}
+.menu{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.menu a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:6px 0;border-bottom:2px solid transparent}
+.menu a.active{border-bottom-color:var(--brand)}
+.langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:8px;padding:2px;margin-left:4px}
+.langs a{padding:2px 8px;border:0;border-radius:6px;font-size:12px;color:var(--mute)}
+.langs a.on{background:var(--brand);color:#fff}
+main{padding:36px 20px 48px}
+h1{font-size:40px;font-weight:800;line-height:1.15;margin:16px 0 18px;letter-spacing:-.5px}
+h2{font-size:24px;font-weight:800;margin:4px 0 12px}
+h3{font-size:18px;font-weight:700;margin:0}
+h4{font-size:16px;font-weight:700;margin:4px 0 6px}
+.lead{font-size:19px;line-height:1.55}
+.who{color:var(--mute)}
+.who b{color:#475569}
+.op{color:var(--mute);font-size:14px;margin:4px 0}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:11px 18px;border-radius:10px;margin-top:10px}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+.block{border-top:1px solid var(--line);padding-top:28px;margin-top:36px}
+.kicker{font-size:12px;letter-spacing:1.4px;font-weight:700;color:var(--mute);margin:0}
+.store{margin:28px 0}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:12px}
+.sh h3 a{color:var(--ink);text-decoration:none}
+.meta{margin:0;font-size:13px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff;display:flex;flex-direction:column}
+.card .tag{font-size:11px;letter-spacing:1.2px;font-weight:700;color:var(--mute);margin:0}
+.card .d{font-size:14px;color:#475569;margin:0 0 10px;flex:1}
+.pp{font-size:15px}
+.pr{font-weight:800;color:var(--brand)}
+.pr.small{font-weight:600;font-size:13px}
+s{color:var(--mute);font-size:13px}
+.pol .card p{flex:1;margin:6px 0 10px}
+.pol .card a{font-weight:700;text-decoration:none}
+.support{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.block.support{border-top:1px solid var(--line)}
+.kv{display:grid;grid-template-columns:170px 1fr;gap:8px 16px;margin:14px 0}
+.kv dt{font-weight:700}
+.kv dd{margin:0}
+.ok{font-weight:700;color:#15803d;margin:8px 0 0}
+.cards{color:var(--mute);font-size:14px}
+.legal{max-width:820px}
+.upd{color:var(--mute);font-size:14px}
+.toc{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 22px;margin:18px 0 26px}
+.toc ol{list-style:none;padding:0;margin:0;columns:2}
+.toc a{text-decoration:none;font-weight:600;font-size:14px;line-height:2}
+.legal-s{scroll-margin-top:80px}
+.legal-s h2{font-size:20px;margin-top:28px}
+.foot{border-top:1px solid var(--line);background:var(--bg2);padding:28px 0;font-size:14px;color:#475569}
+.foot p{margin:4px 0}
+.foot .fco{font-weight:800;color:var(--ink)}
+.flinks a{margin-right:16px;text-decoration:none;font-weight:600}
+.copy{margin-top:12px!important;color:var(--mute)}
+@media(max-width:640px){h1{font-size:30px}.lead{font-size:17px}.kv{grid-template-columns:1fr}.toc ol{columns:1}.menu{gap:12px}.logo span{font-size:14px}}
+body{overflow-wrap:anywhere}
+.lead,.who,.op{max-width:100%}
